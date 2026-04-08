@@ -1,0 +1,11 @@
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore any leftover temporary PDFs from testing
+temp_*.pdf
+temp_*.docx
